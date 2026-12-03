@@ -1,13 +1,23 @@
 [
   {
+    "title": "Glenn Hartwell receives Good Citizen Award for his lifetime of service",
+    "summary": "A road safety advocate, whose dedication has helped make roads safer for countless people, has been presented with a Good Citizen Award in recognition of his outstanding service to the community.",
+    "link": "https://www.coventry.gov.uk/news/article/5601/glenn-hartwell-receives-good-citizen-award-for-his-lifetime-of-service",
+    "date": "2 December 2026",
+    "focused": true,
+    "source": "coventry.gov.uk/news",
+    "sourceUrl": "https://www.coventry.gov.uk/news",
+    "fetchedAt": "3 December 2026 at 09:51"
+  },
+  {
     "title": "Coventry marks World AIDS Day with city-wide show of support",
     "summary": "Coventry landmarks will be lit red on 1 December as the city marks World AIDS Day and stands in solidarity with people living with HIV and AIDS.",
     "link": "https://www.coventry.gov.uk/news/article/5600/coventry-marks-world-aids-day-with-city-wide-show-of-support",
     "date": "1 December 2026",
-    "focused": true,
+    "focused": false,
     "source": "coventry.gov.uk/news",
     "sourceUrl": "https://www.coventry.gov.uk/news",
-    "fetchedAt": "2 December 2026 at 06:29"
+    "fetchedAt": "3 December 2026 at 09:51"
   },
   {
     "title": "Coventry Peace Orchard volunteers receive King's Award for Voluntary Service",
@@ -17,7 +27,7 @@
     "focused": false,
     "source": "coventry.gov.uk/news",
     "sourceUrl": "https://www.coventry.gov.uk/news",
-    "fetchedAt": "2 December 2026 at 06:29"
+    "fetchedAt": "3 December 2026 at 09:51"
   },
   {
     "title": "16 Days of Activism – remembering women",
@@ -27,7 +37,7 @@
     "focused": false,
     "source": "coventry.gov.uk/news",
     "sourceUrl": "https://www.coventry.gov.uk/news",
-    "fetchedAt": "2 December 2026 at 06:29"
+    "fetchedAt": "3 December 2026 at 09:51"
   },
   {
     "title": "Carers Trust recognise Council's digital inclusion work",
@@ -37,7 +47,7 @@
     "focused": false,
     "source": "coventry.gov.uk/news",
     "sourceUrl": "https://www.coventry.gov.uk/news",
-    "fetchedAt": "2 December 2026 at 06:29"
+    "fetchedAt": "3 December 2026 at 09:51"
   },
   {
     "title": "16 Days of Activism Against Gender Based Violence",
@@ -47,16 +57,6 @@
     "focused": false,
     "source": "coventry.gov.uk/news",
     "sourceUrl": "https://www.coventry.gov.uk/news",
-    "fetchedAt": "2 December 2026 at 06:29"
-  },
-  {
-    "title": "Festival of Christmas returns to the city centre for spectacular festive celebration",
-    "summary": "The annual Festival of Christmas will return to Coventry’s city centre on Saturday 21 November for an afternoon and evening of festive fun!",
-    "link": "https://www.coventry.gov.uk/news/article/5595/festival-of-christmas-returns-to-the-city-centre-for-spectacular-festive-celebration",
-    "date": "18 November 2026",
-    "focused": false,
-    "source": "coventry.gov.uk/news",
-    "sourceUrl": "https://www.coventry.gov.uk/news",
-    "fetchedAt": "2 December 2026 at 06:29"
+    "fetchedAt": "3 December 2026 at 09:51"
   }
 ]
