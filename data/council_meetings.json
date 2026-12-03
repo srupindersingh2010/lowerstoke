@@ -11,7 +11,7 @@
     "attendanceChecked": true,
     "ourCouncillors": [],
     "sourceUrl": "https://edemocracy.coventry.gov.uk/mgCalendarAgendaView.aspx?RPID=0&M=12&DD=2026&CID=0&OT=&C=-1&MR=1",
-    "fetchedAt": "3 December 2026 at 09:58"
+    "fetchedAt": "3 December 2026 at 19:50"
   },
   {
     "date": "4 December 2026",
@@ -27,7 +27,7 @@
       "Shahnaz Akhter"
     ],
     "sourceUrl": "https://edemocracy.coventry.gov.uk/mgCalendarAgendaView.aspx?RPID=0&M=12&DD=2026&CID=0&OT=&C=-1&MR=1",
-    "fetchedAt": "3 December 2026 at 09:58"
+    "fetchedAt": "3 December 2026 at 19:50"
   },
   {
     "date": "8 December 2026",
@@ -41,7 +41,7 @@
     "attendanceChecked": true,
     "ourCouncillors": [],
     "sourceUrl": "https://edemocracy.coventry.gov.uk/mgCalendarAgendaView.aspx?RPID=0&M=12&DD=2026&CID=0&OT=&C=-1&MR=1",
-    "fetchedAt": "3 December 2026 at 09:58"
+    "fetchedAt": "3 December 2026 at 19:50"
   },
   {
     "date": "9 December 2026",
@@ -55,7 +55,7 @@
     "attendanceChecked": true,
     "ourCouncillors": [],
     "sourceUrl": "https://edemocracy.coventry.gov.uk/mgCalendarAgendaView.aspx?RPID=0&M=12&DD=2026&CID=0&OT=&C=-1&MR=1",
-    "fetchedAt": "3 December 2026 at 09:58"
+    "fetchedAt": "3 December 2026 at 19:50"
   },
   {
     "date": "9 December 2026",
@@ -71,7 +71,7 @@
       "Rupinder Singh"
     ],
     "sourceUrl": "https://edemocracy.coventry.gov.uk/mgCalendarAgendaView.aspx?RPID=0&M=12&DD=2026&CID=0&OT=&C=-1&MR=1",
-    "fetchedAt": "3 December 2026 at 09:58"
+    "fetchedAt": "3 December 2026 at 19:50"
   },
   {
     "date": "10 December 2026",
@@ -85,7 +85,7 @@
     "attendanceChecked": true,
     "ourCouncillors": [],
     "sourceUrl": "https://edemocracy.coventry.gov.uk/mgCalendarAgendaView.aspx?RPID=0&M=12&DD=2026&CID=0&OT=&C=-1&MR=1",
-    "fetchedAt": "3 December 2026 at 09:58"
+    "fetchedAt": "3 December 2026 at 19:50"
   },
   {
     "date": "10 December 2026",
@@ -101,21 +101,21 @@
       "Shahnaz Akhter"
     ],
     "sourceUrl": "https://edemocracy.coventry.gov.uk/mgCalendarAgendaView.aspx?RPID=0&M=12&DD=2026&CID=0&OT=&C=-1&MR=1",
-    "fetchedAt": "3 December 2026 at 09:58"
+    "fetchedAt": "3 December 2026 at 19:50"
   },
   {
     "date": "11 December 2026",
     "dayOfWeek": "Friday",
     "time": "9.00 am - 5.00 pm",
     "title": "Appointments Panel",
-    "location": "Lord Mayor's Hospitality Suite - Council House",
+    "location": "Room 69 Second Floor, Council House",
     "agendaUrl": "https://edemocracy.coventry.gov.uk/ieListDocuments.aspx?CId=120&MId=13879",
     "attendanceUrl": "https://edemocracy.coventry.gov.uk/mgMeetingAttendance.aspx?ID=13879",
     "withinWeek": false,
     "attendanceChecked": false,
     "ourCouncillors": [],
     "sourceUrl": "https://edemocracy.coventry.gov.uk/mgCalendarAgendaView.aspx?RPID=0&M=12&DD=2026&CID=0&OT=&C=-1&MR=1",
-    "fetchedAt": "3 December 2026 at 09:58"
+    "fetchedAt": "3 December 2026 at 19:50"
   },
   {
     "date": "14 December 2026",
@@ -129,7 +129,7 @@
     "attendanceChecked": false,
     "ourCouncillors": [],
     "sourceUrl": "https://edemocracy.coventry.gov.uk/mgCalendarAgendaView.aspx?RPID=0&M=12&DD=2026&CID=0&OT=&C=-1&MR=1",
-    "fetchedAt": "3 December 2026 at 09:58"
+    "fetchedAt": "3 December 2026 at 19:50"
   },
   {
     "date": "15 December 2026",
@@ -143,7 +143,7 @@
     "attendanceChecked": false,
     "ourCouncillors": [],
     "sourceUrl": "https://edemocracy.coventry.gov.uk/mgCalendarAgendaView.aspx?RPID=0&M=12&DD=2026&CID=0&OT=&C=-1&MR=1",
-    "fetchedAt": "3 December 2026 at 09:58"
+    "fetchedAt": "3 December 2026 at 19:50"
   },
   {
     "date": "15 December 2026",
@@ -157,7 +157,7 @@
     "attendanceChecked": false,
     "ourCouncillors": [],
     "sourceUrl": "https://edemocracy.coventry.gov.uk/mgCalendarAgendaView.aspx?RPID=0&M=12&DD=2026&CID=0&OT=&C=-1&MR=1",
-    "fetchedAt": "3 December 2026 at 09:58"
+    "fetchedAt": "3 December 2026 at 19:50"
   },
   {
     "date": "17 December 2026",
@@ -171,7 +171,7 @@
     "attendanceChecked": false,
     "ourCouncillors": [],
     "sourceUrl": "https://edemocracy.coventry.gov.uk/mgCalendarAgendaView.aspx?RPID=0&M=12&DD=2026&CID=0&OT=&C=-1&MR=1",
-    "fetchedAt": "3 December 2026 at 09:58"
+    "fetchedAt": "3 December 2026 at 19:50"
   },
   {
     "date": "17 December 2026",
@@ -185,6 +185,6 @@
     "attendanceChecked": false,
     "ourCouncillors": [],
     "sourceUrl": "https://edemocracy.coventry.gov.uk/mgCalendarAgendaView.aspx?RPID=0&M=12&DD=2026&CID=0&OT=&C=-1&MR=1",
-    "fetchedAt": "3 December 2026 at 09:58"
+    "fetchedAt": "3 December 2026 at 19:50"
   }
 ]
