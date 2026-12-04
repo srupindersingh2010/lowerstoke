@@ -1,13 +1,23 @@
 [
   {
+    "title": "Coventry Job Shop wins national award for helping young disabled people into work",
+    "summary": "Coventry City Council’s Job Shop has won national recognition for its work helping young disabled people into employment.",
+    "link": "https://www.coventry.gov.uk/news/article/5602/coventry-job-shop-wins-national-award-for-helping-young-disabled-people-into-work",
+    "date": "3 December 2026",
+    "focused": true,
+    "source": "coventry.gov.uk/news",
+    "sourceUrl": "https://www.coventry.gov.uk/news",
+    "fetchedAt": "4 December 2026 at 16:46"
+  },
+  {
     "title": "Glenn Hartwell receives Good Citizen Award for his lifetime of service",
     "summary": "A road safety advocate, whose dedication has helped make roads safer for countless people, has been presented with a Good Citizen Award in recognition of his outstanding service to the community.",
     "link": "https://www.coventry.gov.uk/news/article/5601/glenn-hartwell-receives-good-citizen-award-for-his-lifetime-of-service",
     "date": "2 December 2026",
-    "focused": true,
+    "focused": false,
     "source": "coventry.gov.uk/news",
     "sourceUrl": "https://www.coventry.gov.uk/news",
-    "fetchedAt": "3 December 2026 at 10:54"
+    "fetchedAt": "4 December 2026 at 16:46"
   },
   {
     "title": "Coventry marks World AIDS Day with city-wide show of support",
@@ -17,7 +27,7 @@
     "focused": false,
     "source": "coventry.gov.uk/news",
     "sourceUrl": "https://www.coventry.gov.uk/news",
-    "fetchedAt": "3 December 2026 at 10:54"
+    "fetchedAt": "4 December 2026 at 16:46"
   },
   {
     "title": "Coventry Peace Orchard volunteers receive King's Award for Voluntary Service",
@@ -27,7 +37,7 @@
     "focused": false,
     "source": "coventry.gov.uk/news",
     "sourceUrl": "https://www.coventry.gov.uk/news",
-    "fetchedAt": "3 December 2026 at 10:54"
+    "fetchedAt": "4 December 2026 at 16:46"
   },
   {
     "title": "16 Days of Activism – remembering women",
@@ -37,7 +47,7 @@
     "focused": false,
     "source": "coventry.gov.uk/news",
     "sourceUrl": "https://www.coventry.gov.uk/news",
-    "fetchedAt": "3 December 2026 at 10:54"
+    "fetchedAt": "4 December 2026 at 16:46"
   },
   {
     "title": "Carers Trust recognise Council's digital inclusion work",
@@ -47,16 +57,6 @@
     "focused": false,
     "source": "coventry.gov.uk/news",
     "sourceUrl": "https://www.coventry.gov.uk/news",
-    "fetchedAt": "3 December 2026 at 10:54"
-  },
-  {
-    "title": "16 Days of Activism Against Gender Based Violence",
-    "summary": "Coventry organisations are joining forces to raise awareness of gender-based violence.",
-    "link": "https://www.coventry.gov.uk/news/article/5596/16-days-of-activism-against-gender-based-violence",
-    "date": "23 November 2026",
-    "focused": false,
-    "source": "coventry.gov.uk/news",
-    "sourceUrl": "https://www.coventry.gov.uk/news",
-    "fetchedAt": "3 December 2026 at 10:54"
+    "fetchedAt": "4 December 2026 at 16:46"
   }
 ]
