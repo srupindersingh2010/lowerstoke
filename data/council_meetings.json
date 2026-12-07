@@ -11,7 +11,7 @@
     "attendanceChecked": true,
     "ourCouncillors": [],
     "sourceUrl": "https://edemocracy.coventry.gov.uk/mgCalendarAgendaView.aspx?RPID=0&M=12&DD=2026&CID=0&OT=&C=-1&MR=1",
-    "fetchedAt": "7 December 2026 at 00:23"
+    "fetchedAt": "7 December 2026 at 21:43"
   },
   {
     "date": "9 December 2026",
@@ -25,7 +25,7 @@
     "attendanceChecked": true,
     "ourCouncillors": [],
     "sourceUrl": "https://edemocracy.coventry.gov.uk/mgCalendarAgendaView.aspx?RPID=0&M=12&DD=2026&CID=0&OT=&C=-1&MR=1",
-    "fetchedAt": "7 December 2026 at 00:23"
+    "fetchedAt": "7 December 2026 at 21:43"
   },
   {
     "date": "9 December 2026",
@@ -41,7 +41,7 @@
       "Rupinder Singh"
     ],
     "sourceUrl": "https://edemocracy.coventry.gov.uk/mgCalendarAgendaView.aspx?RPID=0&M=12&DD=2026&CID=0&OT=&C=-1&MR=1",
-    "fetchedAt": "7 December 2026 at 00:23"
+    "fetchedAt": "7 December 2026 at 21:43"
   },
   {
     "date": "10 December 2026",
@@ -55,7 +55,7 @@
     "attendanceChecked": true,
     "ourCouncillors": [],
     "sourceUrl": "https://edemocracy.coventry.gov.uk/mgCalendarAgendaView.aspx?RPID=0&M=12&DD=2026&CID=0&OT=&C=-1&MR=1",
-    "fetchedAt": "7 December 2026 at 00:23"
+    "fetchedAt": "7 December 2026 at 21:43"
   },
   {
     "date": "10 December 2026",
@@ -71,7 +71,7 @@
       "Shahnaz Akhter"
     ],
     "sourceUrl": "https://edemocracy.coventry.gov.uk/mgCalendarAgendaView.aspx?RPID=0&M=12&DD=2026&CID=0&OT=&C=-1&MR=1",
-    "fetchedAt": "7 December 2026 at 00:23"
+    "fetchedAt": "7 December 2026 at 21:43"
   },
   {
     "date": "11 December 2026",
@@ -87,7 +87,7 @@
       "Rupinder Singh"
     ],
     "sourceUrl": "https://edemocracy.coventry.gov.uk/mgCalendarAgendaView.aspx?RPID=0&M=12&DD=2026&CID=0&OT=&C=-1&MR=1",
-    "fetchedAt": "7 December 2026 at 00:23"
+    "fetchedAt": "7 December 2026 at 21:43"
   },
   {
     "date": "14 December 2026",
@@ -97,25 +97,27 @@
     "location": "Diamond Rooms 1 and 2 - Council House",
     "agendaUrl": "https://edemocracy.coventry.gov.uk/ieListDocuments.aspx?CId=553&MId=13880",
     "attendanceUrl": "https://edemocracy.coventry.gov.uk/mgMeetingAttendance.aspx?ID=13880",
-    "withinWeek": false,
-    "attendanceChecked": false,
-    "ourCouncillors": [],
+    "withinWeek": true,
+    "attendanceChecked": true,
+    "ourCouncillors": [
+      "Rupinder Singh"
+    ],
     "sourceUrl": "https://edemocracy.coventry.gov.uk/mgCalendarAgendaView.aspx?RPID=0&M=12&DD=2026&CID=0&OT=&C=-1&MR=1",
-    "fetchedAt": "7 December 2026 at 00:23"
+    "fetchedAt": "7 December 2026 at 21:43"
   },
   {
     "date": "15 December 2026",
     "dayOfWeek": "Tuesday",
     "time": "10.00 am",
     "title": "Licensing and Regulatory Sub Committee (1) (Hackney Carri",
-    "location": "Council House, Coventry",
+    "location": "Diamond Room 2 - Council House",
     "agendaUrl": "https://edemocracy.coventry.gov.uk/ieListDocuments.aspx?CId=778&MId=13724",
     "attendanceUrl": "https://edemocracy.coventry.gov.uk/mgMeetingAttendance.aspx?ID=13724",
     "withinWeek": false,
     "attendanceChecked": false,
     "ourCouncillors": [],
     "sourceUrl": "https://edemocracy.coventry.gov.uk/mgCalendarAgendaView.aspx?RPID=0&M=12&DD=2026&CID=0&OT=&C=-1&MR=1",
-    "fetchedAt": "7 December 2026 at 00:23"
+    "fetchedAt": "7 December 2026 at 21:43"
   },
   {
     "date": "15 December 2026",
@@ -129,7 +131,7 @@
     "attendanceChecked": false,
     "ourCouncillors": [],
     "sourceUrl": "https://edemocracy.coventry.gov.uk/mgCalendarAgendaView.aspx?RPID=0&M=12&DD=2026&CID=0&OT=&C=-1&MR=1",
-    "fetchedAt": "7 December 2026 at 00:23"
+    "fetchedAt": "7 December 2026 at 21:43"
   },
   {
     "date": "17 December 2026",
@@ -143,7 +145,7 @@
     "attendanceChecked": false,
     "ourCouncillors": [],
     "sourceUrl": "https://edemocracy.coventry.gov.uk/mgCalendarAgendaView.aspx?RPID=0&M=12&DD=2026&CID=0&OT=&C=-1&MR=1",
-    "fetchedAt": "7 December 2026 at 00:23"
+    "fetchedAt": "7 December 2026 at 21:43"
   },
   {
     "date": "17 December 2026",
@@ -157,6 +159,20 @@
     "attendanceChecked": false,
     "ourCouncillors": [],
     "sourceUrl": "https://edemocracy.coventry.gov.uk/mgCalendarAgendaView.aspx?RPID=0&M=12&DD=2026&CID=0&OT=&C=-1&MR=1",
-    "fetchedAt": "7 December 2026 at 00:23"
+    "fetchedAt": "7 December 2026 at 21:43"
+  },
+  {
+    "date": "6 January 2027",
+    "dayOfWeek": "Wednesday",
+    "time": "10.00 am - 12.00 pm",
+    "title": "Finance and Corporate Services Scrutiny Board (1)",
+    "location": "Meeting Rooms, Council House, Earl Street, Coventry, CV1 5RR",
+    "agendaUrl": "https://edemocracy.coventry.gov.uk/ieListDocuments.aspx?CId=568&MId=13793",
+    "attendanceUrl": "https://edemocracy.coventry.gov.uk/mgMeetingAttendance.aspx?ID=13793",
+    "withinWeek": false,
+    "attendanceChecked": false,
+    "ourCouncillors": [],
+    "sourceUrl": "https://edemocracy.coventry.gov.uk/mgCalendarAgendaView.aspx?RPID=0&M=12&DD=2026&CID=0&OT=&C=-1&MR=1",
+    "fetchedAt": "7 December 2026 at 21:43"
   }
 ]
