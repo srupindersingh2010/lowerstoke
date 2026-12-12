@@ -1,13 +1,23 @@
 [
   {
+    "title": "Food business fined after failing to train staff and signs of rat activity found",
+    "summary": "A Coventry food business and its director have been fined a total of £11,000 after pleading guilty to food hygiene offences.",
+    "link": "https://www.coventry.gov.uk/news/article/5606/food-business-fined-after-failing-to-train-staff-and-signs-of-rat-activity-found",
+    "date": "11 December 2026",
+    "focused": true,
+    "source": "coventry.gov.uk/news",
+    "sourceUrl": "https://www.coventry.gov.uk/news",
+    "fetchedAt": "12 December 2026 at 01:20"
+  },
+  {
     "title": "Coventry City Council shortlisted for LGC Council of the Year",
     "summary": "Coventry City Council has been shortlisted for Council of the Year at the prestigious LGC Awards 2027, one of the highest honours in local government.",
     "link": "https://www.coventry.gov.uk/news/article/5605/coventry-city-council-shortlisted-for-lgc-council-of-the-year",
     "date": "10 December 2026",
-    "focused": true,
+    "focused": false,
     "source": "coventry.gov.uk/news",
     "sourceUrl": "https://www.coventry.gov.uk/news",
-    "fetchedAt": "11 December 2026 at 02:13"
+    "fetchedAt": "12 December 2026 at 01:20"
   },
   {
     "title": "City lights menorah to celebrate Chanukah",
@@ -17,7 +27,7 @@
     "focused": false,
     "source": "coventry.gov.uk/news",
     "sourceUrl": "https://www.coventry.gov.uk/news",
-    "fetchedAt": "11 December 2026 at 02:13"
+    "fetchedAt": "12 December 2026 at 01:20"
   },
   {
     "title": "Council consultation planned for £9.6m extra investment proposals",
@@ -27,7 +37,7 @@
     "focused": false,
     "source": "coventry.gov.uk/news",
     "sourceUrl": "https://www.coventry.gov.uk/news",
-    "fetchedAt": "11 December 2026 at 02:13"
+    "fetchedAt": "12 December 2026 at 01:20"
   },
   {
     "title": "Coventry Job Shop wins national award for helping young disabled people into work",
@@ -37,7 +47,7 @@
     "focused": false,
     "source": "coventry.gov.uk/news",
     "sourceUrl": "https://www.coventry.gov.uk/news",
-    "fetchedAt": "11 December 2026 at 02:13"
+    "fetchedAt": "12 December 2026 at 01:20"
   },
   {
     "title": "Glenn Hartwell receives Good Citizen Award for his lifetime of service",
@@ -47,16 +57,6 @@
     "focused": false,
     "source": "coventry.gov.uk/news",
     "sourceUrl": "https://www.coventry.gov.uk/news",
-    "fetchedAt": "11 December 2026 at 02:13"
-  },
-  {
-    "title": "Coventry marks World AIDS Day with city-wide show of support",
-    "summary": "Coventry landmarks will be lit red on 1 December as the city marks World AIDS Day and stands in solidarity with people living with HIV and AIDS.",
-    "link": "https://www.coventry.gov.uk/news/article/5600/coventry-marks-world-aids-day-with-city-wide-show-of-support",
-    "date": "1 December 2026",
-    "focused": false,
-    "source": "coventry.gov.uk/news",
-    "sourceUrl": "https://www.coventry.gov.uk/news",
-    "fetchedAt": "11 December 2026 at 02:13"
+    "fetchedAt": "12 December 2026 at 01:20"
   }
 ]
