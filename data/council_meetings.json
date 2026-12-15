@@ -1,21 +1,5 @@
 [
   {
-    "date": "14 December 2026",
-    "dayOfWeek": "Monday",
-    "time": "2.00 pm - 4.00 pm",
-    "title": "Audit and Procurement Committee",
-    "location": "Diamond Rooms 1 and 2 - Council House",
-    "agendaUrl": "https://edemocracy.coventry.gov.uk/ieListDocuments.aspx?CId=553&MId=13880",
-    "attendanceUrl": "https://edemocracy.coventry.gov.uk/mgMeetingAttendance.aspx?ID=13880",
-    "withinWeek": true,
-    "attendanceChecked": true,
-    "ourCouncillors": [
-      "Rupinder Singh"
-    ],
-    "sourceUrl": "https://edemocracy.coventry.gov.uk/mgCalendarAgendaView.aspx?RPID=0&M=12&DD=2026&CID=0&OT=&C=-1&MR=1",
-    "fetchedAt": "14 December 2026 at 09:23"
-  },
-  {
     "date": "15 December 2026",
     "dayOfWeek": "Tuesday",
     "time": "10.00 am",
@@ -29,7 +13,7 @@
       "Shahnaz Akhter"
     ],
     "sourceUrl": "https://edemocracy.coventry.gov.uk/mgCalendarAgendaView.aspx?RPID=0&M=12&DD=2026&CID=0&OT=&C=-1&MR=1",
-    "fetchedAt": "14 December 2026 at 09:23"
+    "fetchedAt": "15 December 2026 at 04:32"
   },
   {
     "date": "15 December 2026",
@@ -45,7 +29,7 @@
       "John Douglas McNicholas"
     ],
     "sourceUrl": "https://edemocracy.coventry.gov.uk/mgCalendarAgendaView.aspx?RPID=0&M=12&DD=2026&CID=0&OT=&C=-1&MR=1",
-    "fetchedAt": "14 December 2026 at 09:23"
+    "fetchedAt": "15 December 2026 at 04:32"
   },
   {
     "date": "17 December 2026",
@@ -59,7 +43,7 @@
     "attendanceChecked": true,
     "ourCouncillors": [],
     "sourceUrl": "https://edemocracy.coventry.gov.uk/mgCalendarAgendaView.aspx?RPID=0&M=12&DD=2026&CID=0&OT=&C=-1&MR=1",
-    "fetchedAt": "14 December 2026 at 09:23"
+    "fetchedAt": "15 December 2026 at 04:32"
   },
   {
     "date": "17 December 2026",
@@ -75,7 +59,7 @@
       "Rupinder Singh"
     ],
     "sourceUrl": "https://edemocracy.coventry.gov.uk/mgCalendarAgendaView.aspx?RPID=0&M=12&DD=2026&CID=0&OT=&C=-1&MR=1",
-    "fetchedAt": "14 December 2026 at 09:23"
+    "fetchedAt": "15 December 2026 at 04:32"
   },
   {
     "date": "6 January 2027",
@@ -89,7 +73,7 @@
     "attendanceChecked": false,
     "ourCouncillors": [],
     "sourceUrl": "https://edemocracy.coventry.gov.uk/mgCalendarAgendaView.aspx?RPID=0&M=12&DD=2026&CID=0&OT=&C=-1&MR=1",
-    "fetchedAt": "14 December 2026 at 09:23"
+    "fetchedAt": "15 December 2026 at 04:32"
   },
   {
     "date": "7 January 2027",
@@ -103,7 +87,7 @@
     "attendanceChecked": false,
     "ourCouncillors": [],
     "sourceUrl": "https://edemocracy.coventry.gov.uk/mgCalendarAgendaView.aspx?RPID=0&M=12&DD=2026&CID=0&OT=&C=-1&MR=1",
-    "fetchedAt": "14 December 2026 at 09:23"
+    "fetchedAt": "15 December 2026 at 04:32"
   },
   {
     "date": "12 January 2027",
@@ -117,7 +101,7 @@
     "attendanceChecked": false,
     "ourCouncillors": [],
     "sourceUrl": "https://edemocracy.coventry.gov.uk/mgCalendarAgendaView.aspx?RPID=0&M=12&DD=2026&CID=0&OT=&C=-1&MR=1",
-    "fetchedAt": "14 December 2026 at 09:23"
+    "fetchedAt": "15 December 2026 at 04:32"
   },
   {
     "date": "13 January 2027",
@@ -131,7 +115,7 @@
     "attendanceChecked": false,
     "ourCouncillors": [],
     "sourceUrl": "https://edemocracy.coventry.gov.uk/mgCalendarAgendaView.aspx?RPID=0&M=12&DD=2026&CID=0&OT=&C=-1&MR=1",
-    "fetchedAt": "14 December 2026 at 09:23"
+    "fetchedAt": "15 December 2026 at 04:32"
   },
   {
     "date": "13 January 2027",
@@ -145,6 +129,6 @@
     "attendanceChecked": false,
     "ourCouncillors": [],
     "sourceUrl": "https://edemocracy.coventry.gov.uk/mgCalendarAgendaView.aspx?RPID=0&M=12&DD=2026&CID=0&OT=&C=-1&MR=1",
-    "fetchedAt": "14 December 2026 at 09:23"
+    "fetchedAt": "15 December 2026 at 04:32"
   }
 ]
