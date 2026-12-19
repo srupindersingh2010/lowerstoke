@@ -144,6 +144,22 @@
       .news-card { flex-direction: column; align-items: flex-start; }
       .tab-link { padding: 10px 12px; font-size: 0.82rem; }
     }
+
+    /* Our Activities */
+    .act-feature { display: grid; grid-template-columns: minmax(0,1.1fr) minmax(0,1fr); gap: 22px; align-items: start; }
+    .act-photos img { width: 100%; border-radius: 6px; display: block; margin-bottom: 8px; }
+    .act-caption { font-size: 0.76rem; color: #888; margin: -2px 0 10px; }
+    .act-feature h3 { margin: 4px 0 8px; color: var(--charcoal); font-size: 1.25rem; }
+    .act-feature p { font-size: 0.95rem; color: #444; margin: 0; }
+    .act-tag { display: inline-block; font-size: 0.72rem; font-weight: bold; padding: 2px 8px; border-radius: 3px; background: #FFEBEE; color: #C62828; text-transform: uppercase; margin-right: 6px; }
+    .act-date { font-size: 0.78rem; color: #888; font-weight: bold; }
+    .act-social-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px,1fr)); gap: 16px; }
+    .act-month { margin-bottom: 10px; border: 1px solid #EAEAEA; border-radius: 6px; background: #FFF; }
+    .act-month summary { cursor: pointer; padding: 12px 16px; font-weight: bold; color: var(--charcoal); }
+    .act-month .gallery-grid { padding: 0 16px 16px; margin-top: 0; }
+    .act-fb-grid { display: flex; flex-wrap: wrap; gap: 16px; justify-content: center; }
+    .act-fb-grid iframe { border: none; overflow: hidden; width: 340px; height: 500px; max-width: 100%; }
+    @media (max-width: 900px) { .act-feature { grid-template-columns: 1fr; } }
   </style>
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-MDG54PFG0Q"></script>
@@ -174,6 +190,7 @@
   <button class="tab-link" data-page="page3" onclick="switchPage('page3',this)">📅 Community Events</button>
   <button class="tab-link" data-page="page4" onclick="switchPage('page4',this)">📋 Report an Issue</button>
   <button class="tab-link" data-page="page5" onclick="switchPage('page5',this)">👥 Councillors' Work</button>
+  <button class="tab-link" data-page="page7" onclick="switchPage('page7',this)">🌟 Our Activities</button>
 </nav>
 
 <div class="container">
@@ -660,6 +677,27 @@
 
     </div>
   </div><!-- /page6 -->
+
+  <!-- PAGE 7 — OUR ACTIVITIES -->
+  <div id="page7" class="page-view">
+    <div class="page-bar"><span>🌟 Our Activities — what your councillors and campaigners have been doing</span></div>
+
+    <div class="card card-red-top" style="margin-bottom:20px;">
+      <div class="section-header"><h2>📰 Latest</h2><span class="fetch-stamp" id="ts-activities"></span></div>
+      <div id="act-latest"><div class="loading">Loading activities…</div></div>
+    </div>
+
+    <div class="card card-dark-top" id="act-social-card" style="margin-bottom:20px;">
+      <div class="section-header"><h2>📣 From Our Social Media — Last Two Weeks</h2></div>
+      <div id="act-social"><div class="loading">Loading…</div></div>
+    </div>
+
+    <div class="card" style="margin-bottom:20px;">
+      <div class="section-header"><h2>🗂️ Archive</h2></div>
+      <p style="color:#555;font-size:0.88rem;margin-top:0;">Earlier stories and posts are kept here, grouped by month. Click a month to open it.</p>
+      <div id="act-archive"><div class="loading">Loading…</div></div>
+    </div>
+  </div><!-- /page7 -->
 
 </div><!-- /container -->
 
@@ -1216,6 +1254,71 @@
   loadJSON('council_meetings.json', renderMeetings);
   loadJSON('wmca_meetings.json',    renderWmcaMeetings);
   loadJSON('casework.json',      renderCasework);
+
+  // ── OUR ACTIVITIES ────────────────────────────────────────────────────────
+  // Newest Word story is featured; older stories go to the Archive.
+  // Social posts from the last 14 days show in their own section; older ones go to the Archive.
+  // Nothing is ever removed — items only move down.
+  var ACT_FB_PAGES = [
+    'https://www.facebook.com/lowerstokelab',
+    'https://www.facebook.com/PatriciaSeamanLowerStoke',
+    'https://www.facebook.com/shahnaz.labour'
+  ];
+  function actDate(s) {
+    var d = new Date(s); if (isNaN(d)) return esc(s || '');
+    return d.toLocaleDateString('en-GB', {day:'numeric', month:'long', year:'numeric'});
+  }
+  function actPhotos(photos, max) {
+    return (photos || []).slice(0, max || 99).map(function(p){
+      return '<img src="'+esc(p.src)+'" alt="'+esc(p.caption || '')+'" loading="lazy">' +
+        (p.caption ? '<div class="act-caption">'+esc(p.caption)+'</div>' : '');
+    }).join('');
+  }
+  function actCard(it) {
+    var tag = it.source === 'word' ? 'Ward story' : (it.page || it.source);
+    var img = it.photos && it.photos.length ? '<div class="gallery-img-wrap"><img src="'+esc(it.photos[0].src)+'" alt="" loading="lazy"></div>' : '';
+    return '<div class="gallery-card">' + img + '<div class="gallery-info">' +
+      '<span class="act-tag">'+esc(tag)+'</span><span class="gallery-date">'+actDate(it.date)+'</span>' +
+      (it.title ? '<h4 style="margin-top:6px;">'+esc(it.title)+'</h4>' : '') +
+      '<p>'+esc(it.summary || it.text || '')+'</p>' +
+      (it.link ? '<a class="gallery-link" href="'+esc(it.link)+'" target="_blank" rel="noopener">View original post →</a>' : '') +
+      '</div></div>';
+  }
+  function renderActivities(d) {
+    stamp('ts-activities', d.updated ? actDate(d.updated) : '');
+    var stories = (d.stories || []).slice().sort(function(a,b){ return (b.added||'').localeCompare(a.added||''); });
+    var social  = (d.social  || []).slice().sort(function(a,b){ return (b.date||'').localeCompare(a.date||''); });
+    var cutoff = Date.now() - 14*24*3600*1000;
+    var recentSocial = social.filter(function(s){ return new Date(s.date).getTime() >= cutoff; });
+    var archive = stories.slice(1).concat(social.filter(function(s){ return new Date(s.date).getTime() < cutoff; }));
+
+    var top = stories[0];
+    document.getElementById('act-latest').innerHTML = top
+      ? '<div class="act-feature"><div class="act-photos">'+actPhotos(top.photos, 4)+'</div><div>' +
+          '<span class="act-date">📅 '+actDate(top.date)+'</span><h3>'+esc(top.title)+'</h3><p>'+esc(top.summary)+'</p></div></div>'
+      : '<div class="empty-state">No stories yet.</div>';
+
+    var fb = '<p style="color:#555;font-size:0.88rem;margin-top:0;">Latest posts from our Facebook pages.</p><div class="act-fb-grid">' +
+      ACT_FB_PAGES.map(function(u){
+        return '<iframe loading="lazy" title="Facebook page" src="https://www.facebook.com/plugins/page.php?href='+encodeURIComponent(u)+'&tabs=timeline&width=340&height=500&small_header=true&adapt_container_width=true&hide_cover=false"></iframe>';
+      }).join('') + '</div>';
+    document.getElementById('act-social').innerHTML = recentSocial.length
+      ? '<div class="act-social-grid">' + recentSocial.map(actCard).join('') + '</div>'
+      : fb;
+
+    if (!archive.length) { document.getElementById('act-archive').innerHTML = '<div class="empty-state">Older stories will appear here.</div>'; return; }
+    var groups = {}, order = [];
+    archive.sort(function(a,b){ return (b.date||'').localeCompare(a.date||''); }).forEach(function(it){
+      var d = new Date(it.date), k = isNaN(d) ? 'Earlier' : d.toLocaleDateString('en-GB',{month:'long',year:'numeric'});
+      if (!groups[k]) { groups[k] = []; order.push(k); }
+      groups[k].push(it);
+    });
+    document.getElementById('act-archive').innerHTML = order.map(function(k, i){
+      return '<details class="act-month"'+(i===0?' open':'')+'><summary>'+esc(k)+' ('+groups[k].length+')</summary>' +
+        '<div class="gallery-grid">'+groups[k].map(actCard).join('')+'</div></details>';
+    }).join('');
+  }
+  loadJSON('activities.json', renderActivities);
 
 
 </script>
