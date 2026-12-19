@@ -1292,10 +1292,25 @@
       (it.link ? '<a class="gallery-link" href="'+esc(it.link)+'" target="_blank" rel="noopener">View original post →</a>' : '') +
       '</div></div>';
   }
+  function actKey(s) {
+    var t = (s.text || '').toLowerCase().replace(/[^a-z0-9]/g, '').slice(0, 25);
+    return t ? (s.date || '').slice(0, 10) + t : '';
+  }
   function renderActivities(d) {
     stamp('ts-activities', d.updated ? actDate(d.updated) : '');
     var stories = (d.stories || []).slice().sort(function(a,b){ return (b.added||'').localeCompare(a.added||''); });
-    var social  = (d.social  || []).slice().sort(function(a,b){ return (b.date||'').localeCompare(a.date||''); });
+    var social  = (d.social  || []).slice().sort(function(a,b){ return (a.date||'').localeCompare(b.date||''); });
+    // The same post shared on two pages is shown once (both stay saved in the data)
+    var seen = {};
+    social = social.filter(function(s){
+      var k = actKey(s);
+      if (!k) return true;
+      if (seen[k]) { if (seen[k].page.indexOf(s.page) < 0) seen[k].page += ' & ' + s.page; return false; }
+      seen[k] = s = Object.assign({}, s); return true;
+    }).map(function(s){
+      var k = actKey(s);
+      return k && seen[k] ? seen[k] : s;
+    }).reverse();
     var cutoff = Date.now() - 14*24*3600*1000;
     var recentSocial = social.filter(function(s){ return new Date(s.date).getTime() >= cutoff; });
     var archive = stories.slice(1).concat(social.filter(function(s){ return new Date(s.date).getTime() < cutoff; }));
@@ -1310,8 +1325,11 @@
       ACT_FB_PAGES.map(function(u){
         return '<iframe loading="lazy" title="Facebook page" src="https://www.facebook.com/plugins/page.php?href='+encodeURIComponent(u)+'&tabs=timeline&width=340&height=500&small_header=true&adapt_container_width=true&hide_cover=false"></iframe>';
       }).join('') + '</div>';
+    // Pages not yet connected for automatic copying keep a live feed box
+    var fbLive = '<h3 style="margin:22px 0 10px;color:var(--charcoal);">Cllr Shahnaz Akhter on Facebook</h3><div class="act-fb-grid">' +
+      '<iframe loading="lazy" title="Facebook page" src="https://www.facebook.com/plugins/page.php?href='+encodeURIComponent('https://www.facebook.com/shahnaz.labour')+'&tabs=timeline&width=340&height=500&small_header=true&adapt_container_width=true&hide_cover=false"></iframe></div>';
     document.getElementById('act-social').innerHTML = recentSocial.length
-      ? '<div class="act-social-grid">' + recentSocial.map(actCard).join('') + '</div>'
+      ? '<div class="act-social-grid">' + recentSocial.map(actCard).join('') + '</div>' + fbLive
       : fb;
 
     if (!archive.length) { document.getElementById('act-archive').innerHTML = '<div class="empty-state">Older stories will appear here.</div>'; return; }
