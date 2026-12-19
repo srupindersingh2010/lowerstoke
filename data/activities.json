@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T23:10:00Z",
+  "updated": "2026-12-19T23:54:42Z",
   "stories": [
     {
       "id": "drive-1LH_5UcRQwwunqeNYNfZH6YBP1QA1AnWA",
@@ -16,7 +16,82 @@
       ]
     }
   ],
-  "social": [],
+  "social": [
+    {
+      "id": "fb-192307071117248_1622661803226701",
+      "source": "facebook",
+      "page": "Lower Stoke Labour",
+      "date": "2026-12-19T18:50:18+0000",
+      "text": "A lovely sunny winter morning at our regular Lower Stoke street surgery today, alongside our dedicated local star Patricia Seaman -Campaigner of Lower Stoke of Lower Stoke. It is always a pleasure to meet our residents, listen to their concerns and discuss matters that are important to our local community. Our wider team is working in many places and initiatives so thanks to everyone for their kind work.",
+      "link": "https://www.facebook.com/1622849626541252/posts/1622661803226701",
+      "photos": [
+        {
+          "src": "assets/activities/fb-192307071117248-1622661803226701-1.jpg",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "id": "fb-192307071117248_1607295594763322",
+      "source": "facebook",
+      "page": "Lower Stoke Labour",
+      "date": "2026-12-06T17:02:47+0000",
+      "text": "An extremely long session, inspired by the energetic Patricia Seaman -Campaigner of Lower Stoke We had a few conversations with a resident & picked up some casework too. An absolutely productive session for The Labour Party by Coventry Labour Party #localvoice #Progressive. We also got 👍🏼 for https://lowerstoke.co.uk. We also have many of our very valuable volunteers working equally hard to share Andy Burnham's positive message of hope.",
+      "link": "https://www.facebook.com/1622849626541252/posts/1607295594763322",
+      "photos": [
+        {
+          "src": "assets/activities/fb-192307071117248-1607295594763322-1.jpg",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "id": "fb-103779795909172_1159081583698501",
+      "source": "facebook",
+      "page": "Patricia Seaman",
+      "date": "2026-12-19T18:47:19+0000",
+      "text": "A lovely sunny winter morning at Lower Stoke street surgery today, alongside with Councillor Rupinder Singh. It is always a pleasure to meet our residents, listen to their concerns and discuss matters that are important to our local community. Our wider Labour in Lower Stoke Coventry team is working in many places and initiatives so thanks to everyone for their kind work.",
+      "link": "https://www.facebook.com/1159269913679668/posts/1159081583698501",
+      "photos": [
+        {
+          "src": "assets/activities/fb-103779795909172-1159081583698501-1.jpg",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "id": "fb-103779795909172_1607295594763322",
+      "source": "facebook",
+      "page": "Patricia Seaman",
+      "date": "2026-12-06T17:31:39+0000",
+      "text": "An extremely long session, inspired by the energetic Patricia Seaman -Campaigner of Lower Stoke We had a few conversations with a resident & picked up some casework too. An absolutely productive session for The Labour Party by Coventry Labour Party #localvoice #Progressive. We also got 👍🏼 for https://lowerstoke.co.uk. We also have many of our very valuable volunteers working equally hard to share Andy Burnham's positive message of hope.",
+      "link": "https://www.facebook.com/1622849626541252/posts/1607295594763322",
+      "photos": [
+        {
+          "src": "assets/activities/fb-103779795909172-1607295594763322-1.jpg",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "id": "fb-103779795909172_1144796731793653",
+      "source": "facebook",
+      "page": "Patricia Seaman",
+      "date": "2026-12-06T15:41:31+0000",
+      "text": "Great Street Surgery session in Lower Stoke yesterday. With Councillor Rupinder Singh and Cllr Shahnaz Akhter, Labour in Lower Stoke Coventry's work is always on, thanks to Coventry Labour Party. Good residents are happy with one place for info: https://www.lowerstoke.co.uk/ Thanks, everyone, for your engagement.",
+      "link": "https://www.facebook.com/1159269913679668/posts/1144796731793653",
+      "photos": [
+        {
+          "src": "assets/activities/fb-103779795909172-1144796731793653-1.jpg",
+          "caption": ""
+        },
+        {
+          "src": "assets/activities/fb-103779795909172-1144796731793653-2.jpg",
+          "caption": ""
+        }
+      ]
+    }
+  ],
   "usedDriveImages": [
     "1T3elw7aEXlzuRR2mHJGxRj656cRtC3T4"
   ]
