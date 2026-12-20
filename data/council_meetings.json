@@ -11,7 +11,7 @@
     "attendanceChecked": false,
     "ourCouncillors": [],
     "sourceUrl": "https://edemocracy.coventry.gov.uk/mgCalendarAgendaView.aspx?RPID=0&M=12&DD=2026&CID=0&OT=&C=-1&MR=1",
-    "fetchedAt": "19 December 2026 at 21:16"
+    "fetchedAt": "20 December 2026 at 14:13"
   },
   {
     "date": "7 January 2027",
@@ -25,7 +25,7 @@
     "attendanceChecked": false,
     "ourCouncillors": [],
     "sourceUrl": "https://edemocracy.coventry.gov.uk/mgCalendarAgendaView.aspx?RPID=0&M=12&DD=2026&CID=0&OT=&C=-1&MR=1",
-    "fetchedAt": "19 December 2026 at 21:16"
+    "fetchedAt": "20 December 2026 at 14:13"
   },
   {
     "date": "12 January 2027",
@@ -39,7 +39,7 @@
     "attendanceChecked": false,
     "ourCouncillors": [],
     "sourceUrl": "https://edemocracy.coventry.gov.uk/mgCalendarAgendaView.aspx?RPID=0&M=12&DD=2026&CID=0&OT=&C=-1&MR=1",
-    "fetchedAt": "19 December 2026 at 21:16"
+    "fetchedAt": "20 December 2026 at 14:13"
   },
   {
     "date": "13 January 2027",
@@ -53,7 +53,7 @@
     "attendanceChecked": false,
     "ourCouncillors": [],
     "sourceUrl": "https://edemocracy.coventry.gov.uk/mgCalendarAgendaView.aspx?RPID=0&M=12&DD=2026&CID=0&OT=&C=-1&MR=1",
-    "fetchedAt": "19 December 2026 at 21:16"
+    "fetchedAt": "20 December 2026 at 14:13"
   },
   {
     "date": "13 January 2027",
@@ -67,7 +67,7 @@
     "attendanceChecked": false,
     "ourCouncillors": [],
     "sourceUrl": "https://edemocracy.coventry.gov.uk/mgCalendarAgendaView.aspx?RPID=0&M=12&DD=2026&CID=0&OT=&C=-1&MR=1",
-    "fetchedAt": "19 December 2026 at 21:16"
+    "fetchedAt": "20 December 2026 at 14:13"
   },
   {
     "date": "18 January 2027",
@@ -81,6 +81,20 @@
     "attendanceChecked": false,
     "ourCouncillors": [],
     "sourceUrl": "https://edemocracy.coventry.gov.uk/mgCalendarAgendaView.aspx?RPID=0&M=12&DD=2026&CID=0&OT=&C=-1&MR=1",
-    "fetchedAt": "19 December 2026 at 21:16"
+    "fetchedAt": "20 December 2026 at 14:13"
+  },
+  {
+    "date": "19 January 2027",
+    "dayOfWeek": "Tuesday",
+    "time": "10.00 am",
+    "title": "Licensing and Regulatory Sub-Committee (2) (Hackney Carri",
+    "location": "Council House, Coventry",
+    "agendaUrl": "https://edemocracy.coventry.gov.uk/ieListDocuments.aspx?CId=779&MId=13725",
+    "attendanceUrl": "https://edemocracy.coventry.gov.uk/mgMeetingAttendance.aspx?ID=13725",
+    "withinWeek": false,
+    "attendanceChecked": false,
+    "ourCouncillors": [],
+    "sourceUrl": "https://edemocracy.coventry.gov.uk/mgCalendarAgendaView.aspx?RPID=0&M=12&DD=2026&CID=0&OT=&C=-1&MR=1",
+    "fetchedAt": "20 December 2026 at 14:13"
   }
 ]
