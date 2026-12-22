@@ -1,13 +1,23 @@
 [
   {
+    "title": "Council helps community groups secure £50,000 to improve spaces and events across Coventry",
+    "summary": "11 community organisations across Coventry are set to benefit from a share of £50,000 after receiving support through Coventry City Council's Pride in Place Community Events Enablement Grant programme",
+    "link": "https://www.coventry.gov.uk/news/article/5612/council-helps-community-groups-secure-50-000-to-improve-spaces-and-events-across-coventry",
+    "date": "22 December 2026",
+    "focused": true,
+    "source": "coventry.gov.uk/news",
+    "sourceUrl": "https://www.coventry.gov.uk/news",
+    "fetchedAt": "22 December 2026 at 15:52"
+  },
+  {
     "title": "Local Plan and Brownfield site first approach gets the green light",
     "summary": "Coventry’s Local Plan, which sets out development guidance until 2042, has the backing of the Planning Inspectorate.",
     "link": "https://www.coventry.gov.uk/news/article/5611/local-plan-and-brownfield-site-first-approach-gets-the-green-light",
     "date": "18 December 2026",
-    "focused": true,
+    "focused": false,
     "source": "coventry.gov.uk/news",
     "sourceUrl": "https://www.coventry.gov.uk/news",
-    "fetchedAt": "21 December 2026 at 18:39"
+    "fetchedAt": "22 December 2026 at 15:52"
   },
   {
     "title": "New Landlord Register will boost housing standards in the city",
@@ -17,7 +27,7 @@
     "focused": false,
     "source": "coventry.gov.uk/news",
     "sourceUrl": "https://www.coventry.gov.uk/news",
-    "fetchedAt": "21 December 2026 at 18:39"
+    "fetchedAt": "22 December 2026 at 15:52"
   },
   {
     "title": "Coventry Music Christmas Concert fills Central Hall with festive joy",
@@ -27,7 +37,7 @@
     "focused": false,
     "source": "coventry.gov.uk/news",
     "sourceUrl": "https://www.coventry.gov.uk/news",
-    "fetchedAt": "21 December 2026 at 18:39"
+    "fetchedAt": "22 December 2026 at 15:52"
   },
   {
     "title": "Book Awards set to return in New Year",
@@ -37,7 +47,7 @@
     "focused": false,
     "source": "coventry.gov.uk/news",
     "sourceUrl": "https://www.coventry.gov.uk/news",
-    "fetchedAt": "21 December 2026 at 18:39"
+    "fetchedAt": "22 December 2026 at 15:52"
   },
   {
     "title": "Food business fined after failing to train staff and signs of rat activity found",
@@ -47,16 +57,6 @@
     "focused": false,
     "source": "coventry.gov.uk/news",
     "sourceUrl": "https://www.coventry.gov.uk/news",
-    "fetchedAt": "21 December 2026 at 18:39"
-  },
-  {
-    "title": "Coventry City Council shortlisted for LGC Council of the Year",
-    "summary": "Coventry City Council has been shortlisted for Council of the Year at the prestigious LGC Awards 2027, one of the highest honours in local government.",
-    "link": "https://www.coventry.gov.uk/news/article/5605/coventry-city-council-shortlisted-for-lgc-council-of-the-year",
-    "date": "10 December 2026",
-    "focused": false,
-    "source": "coventry.gov.uk/news",
-    "sourceUrl": "https://www.coventry.gov.uk/news",
-    "fetchedAt": "21 December 2026 at 18:39"
+    "fetchedAt": "22 December 2026 at 15:52"
   }
 ]
