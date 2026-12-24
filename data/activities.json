@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T23:54:42Z",
+  "updated": "2026-12-24T23:10:31Z",
   "stories": [
     {
       "id": "drive-1LH_5UcRQwwunqeNYNfZH6YBP1QA1AnWA",
@@ -87,6 +87,20 @@
         },
         {
           "src": "assets/activities/fb-103779795909172-1144796731793653-2.jpg",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "id": "fb-192307071117248_1628269745999240",
+      "source": "facebook",
+      "page": "Lower Stoke Labour",
+      "date": "2026-12-24T17:53:45+0000",
+      "text": "❤️ Christmas Greetings to Everyone! 🎄 Whatever our faith, beliefs, culture or background, love is a universal language that connects us all. May we celebrate our shared humanity, embrace our differences, reach out to those who are lonely and bring kindness into the lives of others. Let us make love not simply a message for Christmas, but a guiding principle for every day of our lives.",
+      "link": "https://www.facebook.com/1622849626541252/posts/1628269745999240",
+      "photos": [
+        {
+          "src": "assets/activities/fb-192307071117248-1628269745999240-1.jpg",
           "caption": ""
         }
       ]
